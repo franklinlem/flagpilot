@@ -23,8 +23,8 @@
   "devDependencies": {
     "@stoplight/spectral-cli": "6.17.0",
     "openapi-typescript": "7.13.0",
-    "eslint": "10.13.0",
-    "typescript-eslint": "8.72.0",
+    "eslint": "10.17.0",
+    "typescript-eslint": "8.77.0",
     "@eslint/js": "10.0.1",
     "typescript": "5.9.3"
   }
